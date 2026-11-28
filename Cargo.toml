@@ -11,7 +11,7 @@ name = "tomledit"
 [dependencies]
 parking_lot = "0.12"
 toml_edit = "0.25.9"
-toml_parser = { version = "1.1.3", features = ["unsafe"] }
+toml_parser = { version = "1.1.3", features = ["simd", "unsafe"] }
 
 [dependencies.pyo3]
 version = "0.30.1"

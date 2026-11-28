@@ -2,7 +2,10 @@
 
 ## Unreleased
 
+## 1.2.11 (28 November 2026)
+
 - Inline tables no longer report a comment after `{` as the first key's comment.
+- upgrade dependencies
 
 ## 1.2.10 (15 November 2026)
 

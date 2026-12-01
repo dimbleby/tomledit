@@ -81,8 +81,8 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "mimalloc"
-version = "3.7.1"
-source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.1#1c842769cd1ef35f044f659804806505b58f0b48"
+version = "3.7.2"
+source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.2#d152301e379fd5040408a9a1f60b4b0db9811ab4"
 dependencies = [
  "mimalloc-sys",
  "rustversion",
@@ -90,8 +90,8 @@ dependencies = [
 
 [[package]]
 name = "mimalloc-sys"
-version = "3.7.1"
-source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.1#1c842769cd1ef35f044f659804806505b58f0b48"
+version = "3.7.2"
+source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.2#d152301e379fd5040408a9a1f60b4b0db9811ab4"
 dependencies = [
  "cc",
  "rustversion",

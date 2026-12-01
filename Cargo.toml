@@ -18,7 +18,7 @@ version = "0.30.1"
 features = ["abi3-py311", "abi3t-py315", "parking_lot"]
 
 [dependencies.mimalloc]
-tag = "v3.7.1"
+tag = "v3.7.2"
 # https://github.com/microsoft/mimalloc/issues/1405
 git = "https://github.com/microsoft/mimalloc.git"
 features = ["local_dynamic_tls"]

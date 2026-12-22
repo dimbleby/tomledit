@@ -152,12 +152,11 @@ applies. The wheel maturin produces is chosen by the interpreter it builds
 against: GIL CPython 3.11-3.14 → one `abi3` wheel; free-threaded 3.14t → a
 version-specific `cp314-cp314t` wheel (abi3t starts at 3.15); CPython 3.15+ (GIL
 or free-threaded) → one `abi3.abi3t` wheel (PEP 803).
-Release wheels use maturin's PGO build on native glibc Linux and native macOS
-and Windows x86/x64 jobs. Cross-compiled Linux and musllinux targets use the
+Release wheels use maturin's PGO build on native glibc Linux, macOS, and
+Windows jobs. Cross-compiled Linux and musllinux targets use the
 ordinary release profile because their instrumented wheels cannot run during
-profile training. Windows ARM64 is also non-PGO because its Rust-generated
-instrumentation profiles cannot currently be merged by `llvm-profdata`; track
-rust-lang/rust#156675 before re-enabling it.
+profile training. Windows ARM64 uses `rust-lld` to work around
+rust-lang/rust#156675.
 Manylinux2014 cross-builds compile C with Clang and the existing target
 sysroot because the bundled GCC 4.8 lacks C11 atomics.
 

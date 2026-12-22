@@ -35,7 +35,7 @@ jobs:
         uses: PyO3/maturin-action@v1.51.0
         with:
           command: sdist
-          maturin-version: v1.16.0
+          maturin-version: v1.17.0
           args: --out dist
 
       - uses: actions/upload-artifact@v7.0.2
@@ -156,7 +156,7 @@ jobs:
         env:
           MATURIN_PGO: ${{ matrix.platform.pgo }}
         with:
-          maturin-version: v1.16.0
+          maturin-version: v1.17.0
           target: ${{ matrix.platform.target }}
           manylinux: ${{ matrix.platform.manylinux || 'auto' }}
           rustup-components: ${{ matrix.platform.pgo && 'llvm-tools-preview' || '' }}

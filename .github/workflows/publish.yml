@@ -117,8 +117,7 @@ jobs:
           - os: windows-11-arm
             target: aarch64-pc-windows-msvc
             python-architecture: arm64
-            # Re-enable once rust-lang/rust#156675 is fixed.
-            pgo: false
+            pgo: true
         build:
           # The pyo3 dependency enables both abi3-py311 and abi3t-py315, so the
           # wheel each leg produces is selected by the interpreter it builds
@@ -155,6 +154,8 @@ jobs:
         uses: PyO3/maturin-action@v1.51.0
         env:
           MATURIN_PGO: ${{ matrix.platform.pgo }}
+          # ARM64 MSVC linker breaks PGO profiles: rust-lang/rust#156675.
+          CARGO_TARGET_AARCH64_PC_WINDOWS_MSVC_LINKER: rust-lld
         with:
           maturin-version: v1.16.0
           target: ${{ matrix.platform.target }}

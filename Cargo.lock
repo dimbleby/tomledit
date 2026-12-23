@@ -65,6 +65,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
+name = "libmimalloc-sys"
+version = "3.7.3"
+source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.3#b6d7aea7fb5715860553ed358d8beccab6de7902"
+dependencies = [
+ "cc",
+ "rustversion",
+]
+
+[[package]]
 name = "lock_api"
 version = "0.4.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -81,19 +90,10 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "mimalloc"
-version = "3.7.2"
-source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.2#d152301e379fd5040408a9a1f60b4b0db9811ab4"
+version = "3.7.3"
+source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.3#b6d7aea7fb5715860553ed358d8beccab6de7902"
 dependencies = [
- "mimalloc-sys",
- "rustversion",
-]
-
-[[package]]
-name = "mimalloc-sys"
-version = "3.7.2"
-source = "git+https://github.com/microsoft/mimalloc.git?tag=v3.7.2#d152301e379fd5040408a9a1f60b4b0db9811ab4"
-dependencies = [
- "cc",
+ "libmimalloc-sys",
  "rustversion",
 ]
 
